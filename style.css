@@ -58,3 +58,29 @@
 @media(max-width:900px){.avatar-frame{width:min(370px,82%)}.card-top{right:0}.card-bottom{left:0}}
 @media(max-width:650px){.hero-visual{height:400px}.avatar-frame{width:min(300px,78%);border-radius:34px}.hero-visual:after{width:330px}.hero-visual .orbit-one{width:370px}.hero-visual .orbit-two{width:390px}.card-top{top:48px;right:0}.card-bottom{bottom:55px;left:0}.visual-caption{bottom:8px;font-size:7px}}
 @media(prefers-reduced-motion:reduce){.shina-avatar,.hero-visual:before,.avatar-shine{animation:none}.avatar-frame,.floating-card{transition:none}}
+
+
+/* SHINA AVATAR — perfectly circular portrait */
+.hero-visual .avatar-frame{
+  width:min(390px,78%);
+  aspect-ratio:1/1;
+  height:auto;
+  border-radius:50%;
+  overflow:hidden;
+  clip-path:circle(50% at 50% 50%);
+  border:2px solid #78e5f5;
+  box-shadow:0 0 0 9px #48c8ed12,0 0 0 18px #8c78ff0a,0 22px 75px #000b,0 0 48px #28c8ed44;
+}
+.hero-visual .avatar-frame:before{
+  border-radius:50%;
+  background:linear-gradient(145deg,#ffffff10,transparent 35%,transparent 78%,#2dd7ef0c);
+}
+.hero-visual .shina-avatar{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center;
+}
+@media(max-width:650px){
+  .hero-visual .avatar-frame{width:min(300px,76%);border-radius:50%}
+}
