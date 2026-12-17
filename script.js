@@ -1,1 +1,9 @@
-const menuToggle=document.getElementById("menuToggle");const nav=document.getElementById("nav");menuToggle?.addEventListener("click",()=>nav.classList.toggle("open"));nav?.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));document.getElementById("year").textContent=new Date().getFullYear();const apkButton=document.getElementById("apkButton");const apkStatus=document.getElementById("apkStatus");apkButton?.addEventListener("click",async e=>{e.preventDefault();try{const response=await fetch("assets/shina.apk",{method:"HEAD",cache:"no-store"});if(response.ok){window.location.href="assets/shina.apk";}else{apkStatus.innerHTML='<span class="status-dot"></span> فایل نصب هنوز بارگذاری نشده؛ پس از قرار دادن APK این دکمه فعال می‌شود.';}}catch(_){apkStatus.innerHTML='<span class="status-dot"></span> برای دریافت APK ابتدا فایل نصب باید روی سایت قرار بگیرد.';}});
+const menuToggle=document.getElementById("menuToggle");
+const nav=document.getElementById("nav");
+menuToggle?.addEventListener("click",()=>nav.classList.toggle("open"));
+nav?.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
+const year=document.getElementById("year");
+if(year) year.textContent=new Date().getFullYear();
+// APK is bundled locally at assets/shina.apk; use a direct download link.
+const apkButton=document.getElementById("apkButton");
+if(apkButton){apkButton.href="assets/shina.apk";apkButton.setAttribute("download","Shina.apk");}
