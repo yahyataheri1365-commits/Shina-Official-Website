@@ -21,3 +21,18 @@
 @keyframes shinaOrbit{to{transform:rotate(335deg)}}
 @keyframes sparkPulse{from{opacity:.45;transform:scale(.8)}to{opacity:1;transform:scale(1.2)}}
 @media(max-width:650px){.showcase-card{grid-template-columns:1fr;padding:22px 18px;gap:5px}.showcase-visual{height:220px;order:1}.showcase-copy{order:2;text-align:center}.showcase-copy .eyebrow{justify-content:center}.showcase-copy h2{font-size:24px}.showcase-avatar{width:165px;height:165px}.showcase-orbit{width:195px;height:195px}.showcase-orbit.orbit-b{width:220px;height:150px}}
+
+
+/* Visual refresh: animated avatar treatment and real Android app screenshot */
+.avatar-frame{background:transparent;overflow:visible}
+.shina-avatar{animation:shinaAvatarFloat 4.5s ease-in-out infinite;filter:drop-shadow(0 0 16px #27c8f066) drop-shadow(0 0 32px #706cff44)}
+@keyframes shinaAvatarFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-8px) scale(1.012)}}
+.app-preview-visual{height:auto;min-height:330px;overflow:visible}
+.app-preview-card{position:relative;z-index:2;margin:0;width:min(245px,78%);padding:8px;border:1px solid #4d86b9;border-radius:24px;background:linear-gradient(145deg,#142944,#0a1426);box-shadow:0 22px 65px #0009,0 0 35px #23cde533;transform:rotate(-3deg);transition:transform .3s ease,box-shadow .3s ease}
+.app-preview-card:hover{transform:rotate(0) translateY(-5px);box-shadow:0 28px 75px #000b,0 0 45px #23cde555}
+.app-preview-card img{display:block;width:100%;height:auto;max-height:490px;object-fit:contain;border-radius:16px;background:#081222}
+.app-preview-card figcaption{text-align:center;padding:9px 4px 3px;color:#a8c6e8;font-size:10px}
+.app-preview-visual .android-chip{z-index:3;bottom:5px;right:-5px}
+#apkButton[aria-disabled="true"]{opacity:.62;cursor:not-allowed;filter:saturate(.55)}
+.apk-status:not(.apk-ready){color:#ffca8a}
+@media(max-width:650px){.app-preview-visual{min-height:300px}.app-preview-card{width:min(220px,76%)}.app-preview-card img{max-height:420px}.app-preview-visual .android-chip{right:0;bottom:0}}
