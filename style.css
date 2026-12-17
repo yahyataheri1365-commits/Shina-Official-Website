@@ -36,3 +36,25 @@
 #apkButton[aria-disabled="true"]{opacity:.62;cursor:not-allowed;filter:saturate(.55)}
 .apk-status:not(.apk-ready){color:#ffca8a}
 @media(max-width:650px){.app-preview-visual{min-height:300px}.app-preview-card{width:min(220px,76%)}.app-preview-card img{max-height:420px}.app-preview-visual .android-chip{right:0;bottom:0}}
+
+
+/* SHINA HERO VISUAL — premium focused treatment */
+.hero-visual{isolation:isolate;perspective:1100px}
+.hero-visual:before{content:"";position:absolute;z-index:-2;width:min(470px,96%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 48%,#1b9cc94a 0,#4355b52b 42%,#6a42a51c 61%,transparent 73%);filter:blur(12px);animation:heroAura 6s ease-in-out infinite alternate}
+.hero-visual:after{content:"";position:absolute;z-index:-1;width:min(430px,88%);aspect-ratio:1;border-radius:50%;border:1px solid #61d9f044;box-shadow:0 0 0 14px #4ba9e00a,0 0 0 30px #8c78ff08,inset 0 0 55px #3189d012;transform:rotate(-18deg)}
+.avatar-frame{width:min(410px,82%);aspect-ratio:1/1;border-radius:42px;overflow:hidden;border:1px solid #83eaff88;background:linear-gradient(145deg,#172e4b,#090f20 72%);box-shadow:0 28px 85px #000b,0 0 0 8px #48c8ed0c,0 0 42px #28c8ed35,inset 0 1px #ffffff38;transform:rotateY(-5deg) rotateX(2deg);transition:transform .45s ease,box-shadow .45s ease}
+.avatar-frame:hover{transform:rotateY(0) rotateX(0) translateY(-7px);box-shadow:0 34px 95px #000c,0 0 0 9px #48c8ed12,0 0 58px #28c8ed55,inset 0 1px #ffffff55}
+.avatar-frame:before{background:linear-gradient(145deg,#ffffff12,transparent 28%,transparent 72%,#2dd7ef12)}
+.shina-avatar{object-fit:cover;object-position:center;width:100%;height:100%;filter:drop-shadow(0 0 16px #27c8f066) drop-shadow(0 0 34px #706cff55);animation:shinaAvatarFloat 4.5s ease-in-out infinite}
+.avatar-shine{background:linear-gradient(115deg,transparent 18%,#ffffff18 40%,transparent 54%);mix-blend-mode:screen;animation:heroShimmer 7s ease-in-out infinite}
+.hero-visual .orbit-one{width:min(500px,105%);height:auto;aspect-ratio:2.55/1;border-color:#59d9f044}
+.hero-visual .orbit-two{width:min(540px,112%);height:auto;aspect-ratio:2.05/1;border-color:#a28bff38}
+.floating-card{border-color:#4b789d;background:linear-gradient(135deg,#142943f2,#0b1729ed);box-shadow:0 16px 42px #0009,0 0 22px #28c8ed12;backdrop-filter:blur(18px)}
+.card-top{top:82px;right:-5px}
+.card-bottom{bottom:78px;left:-4px}
+.visual-caption{bottom:14px;color:#7da9ca;text-shadow:0 0 16px #37cbe966}
+@keyframes heroAura{from{transform:scale(.94);opacity:.65}to{transform:scale(1.06);opacity:1}}
+@keyframes heroShimmer{0%,100%{opacity:.35;transform:translateX(-8%)}50%{opacity:.8;transform:translateX(8%)}}
+@media(max-width:900px){.avatar-frame{width:min(370px,82%)}.card-top{right:0}.card-bottom{left:0}}
+@media(max-width:650px){.hero-visual{height:400px}.avatar-frame{width:min(300px,78%);border-radius:34px}.hero-visual:after{width:330px}.hero-visual .orbit-one{width:370px}.hero-visual .orbit-two{width:390px}.card-top{top:48px;right:0}.card-bottom{bottom:55px;left:0}.visual-caption{bottom:8px;font-size:7px}}
+@media(prefers-reduced-motion:reduce){.shina-avatar,.hero-visual:before,.avatar-shine{animation:none}.avatar-frame,.floating-card{transition:none}}
